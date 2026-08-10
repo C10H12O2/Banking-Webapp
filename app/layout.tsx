@@ -11,7 +11,7 @@ const ibmPlexSerif = IBM_Plex_Serif({
 
 export const metadata: Metadata = {
   title: "Origin",
-  description: "Origin is a moedrn banking platform for everyone",
+  description: "Origin is a modern banking platform for everyone",
   icons:{
     icon:'/icons/logo.svg'
   }
